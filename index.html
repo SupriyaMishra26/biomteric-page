@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Biometric Intelligence — Enterprise Identity Verification</title>
+    
+    <!-- Meta Descriptions for SEO -->
+    <meta name="description" content="Cinematic, scroll-driven enterprise biometric verification platform powered by advanced computer vision, facial recognition, and real-time authentication.">
+    
+    <!-- CSS Link -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <!-- Premium Backdrops & Filters -->
+    <div class="noise-overlay" id="noise-layer"></div>
+    <div class="vignette-overlay" id="vignette-layer"></div>
+    <div class="grid-lines" id="grid-layer"></div>
+    <div class="custom-cursor" id="app-cursor"></div>
+
+    <!-- Header Navigation -->
+    <header class="site-header" id="main-header">
+        <a href="#" class="logo-wrapper">
+            <div class="logo-icon"></div>
+            <span>Biometric</span>
+        </a>
+        <nav class="site-nav">
+            <a href="#technology" class="interactive">Technology</a>
+            <a href="#security" class="interactive">Security</a>
+            <a href="#enterprise" class="interactive">Enterprise</a>
+            <a href="#developer" class="interactive">Developer</a>
+        </nav>
+        <button class="cta-btn header-cta interactive">Request Demo</button>
+    </header>
+
+    <!-- Luxury Preloader -->
+    <div id="loader-screen">
+        <div class="loader-content">
+            <div class="loader-title">BIOMETRIC SYSTEM</div>
+            <div class="loader-tagline">INITIALIZING SECURE PROTOCOLS</div>
+            <div class="loader-progress-container">
+                <div id="loader-bar-fill"></div>
+            </div>
+            <div id="loader-progress">0%</div>
+        </div>
+    </div>
+
+    <!-- Fixed Viewport Canvas Container -->
+    <div class="canvas-wrapper">
+        <!-- Three.js Ambient Particle Layer -->
+        <canvas id="three-bg-canvas"></canvas>
+        <!-- 2D Image Sequence Canvas -->
+        <canvas id="sequence-canvas"></canvas>
+    </div>
+
+    <!-- High-Tech Biometric Telemetry HUD Overlay -->
+    <div class="hud-overlay" id="hud-container">
+        <!-- Top Tech Info -->
+        <div class="hud-panel hud-top-left">
+            <div>SYS_STATUS: <span id="hud-sys-status">ACTIVE</span></div>
+            <div>ALGORITHM: <span id="hud-algo">NEURAL_EMBED_V4.2</span></div>
+            <div>LINK_CHANNEL: <span id="hud-conn" class="hud-pulse">SECURE_LINK</span></div>
+        </div>
+        <div class="hud-panel hud-top-right">
+            <div>SESSION_ID: <span id="hud-session-id">AETH-8849-X</span></div>
+            <div>SEC_KEY: <span id="hud-seq-name">SCENE1</span></div>
+            <div>FRAME: <span id="hud-frame-num">001</span> / <span id="hud-frame-total">120</span></div>
+        </div>
+        
+        <!-- Reticle Scanner Bracket -->
+        <div class="hud-scanner" id="hud-scanner-reticle">
+            <div class="scanner-bracket bracket-tl"></div>
+            <div class="scanner-bracket bracket-tr"></div>
+            <div class="scanner-bracket bracket-bl"></div>
+            <div class="scanner-bracket bracket-br"></div>
+            <div class="scanner-line"></div>
+            <div class="scanner-readout" id="hud-scanner-readout">SYSTEM READY</div>
+        </div>
+
+        <!-- Bottom Tech Info -->
+        <div class="hud-panel hud-bottom-left">
+            <div>ENCRYPTION: AES_GCM_256</div>
+            <div>QUALITY_SCORE: <span id="hud-quality-metric">100%</span></div>
+        </div>
+        <div class="hud-panel hud-bottom-right">
+            <div>NETWORK_LATENCY: <span id="hud-latency">12ms</span></div>
+            <div>SCAN_ENERGY: 99.4W</div>
+        </div>
+    </div>
+
+    <!-- Master Scroll Container (Natural scroll flow) -->
+    <main class="scroll-container" id="scroll-wrapper">
+        
+        <!-- Section 1: Hero -->
+        <section class="narrative-section align-left" id="sec-hero">
+            <div class="content-card">
+                <span class="badge">SECURE IDENTITY GATEWAY</span>
+                <h1 class="split-heading">BIOMETRIC INTELLIGENCE</h1>
+                <p class="fade-up-text">Enterprise-grade identity verification powered by advanced computer vision, facial recognition, and real-time authentication.</p>
+                <button class="cta-btn interactive">Request Demo</button>
+            </div>
+        </section>
+
+        <!-- Section 2: Quality Validation -->
+        <section class="narrative-section align-right" id="sec-quality">
+            <div class="content-card">
+                <span class="badge">PRECISION SCANNING</span>
+                <h1 class="split-heading">QUALITY VALIDATION</h1>
+                <p class="fade-up-text">Every capture is inspected for blur, framing, angle, and lighting before enrollment. Only trusted biometric data enters the system.</p>
+                <button class="cta-btn interactive">Explore Standards</button>
+            </div>
+        </section>
+
+        <!-- Section 3: Liveness Check -->
+        <section class="narrative-section align-left" id="sec-liveness">
+            <div class="content-card">
+                <span class="badge">ANTI-SPOOFING PROTOCOL</span>
+                <h1 class="split-heading">LIVE LIVENESS CHECK</h1>
+                <p class="fade-up-text">Advanced movement analysis verifies human presence before authentication occurs. Detect spoofing attempts instantly.</p>
+                <button class="cta-btn interactive">Run Simulation</button>
+            </div>
+        </section>
+
+        <!-- Section 4: Identity Match -->
+        <section class="narrative-section align-right" id="sec-identity">
+            <div class="content-card">
+                <span class="badge">NEURAL EMBEDDINGS</span>
+                <h1 class="split-heading">IDENTITY MATCHING</h1>
+                <p class="fade-up-text">Biometric embeddings are matched against verified identity records with enterprise-grade accuracy. Fast. Secure. Reliable.</p>
+                <button class="cta-btn interactive">View Benchmark</button>
+            </div>
+        </section>
+
+        <!-- Section 5: Office Technology -->
+        <section class="narrative-section align-left" id="sec-office">
+            <div class="content-card">
+                <span class="badge">ENTERPRISE DEPLOYMENT</span>
+                <h1 class="split-heading">SMART WORKSPACE SECURITY</h1>
+                <p class="fade-up-text">Deploy biometric verification across offices, secure facilities, visitor systems, and workforce authentication workflows.</p>
+                <button class="cta-btn interactive">Read Case Study</button>
+            </div>
+        </section>
+
+        <!-- Section 6: Final Call to Action -->
+        <section class="narrative-section align-center" id="sec-cta">
+            <div class="content-card">
+                <span class="badge">COMMENCE DEPLOYMENT</span>
+                <h1 class="split-heading">THE FUTURE OF TRUSTED IDENTITY</h1>
+                <p class="fade-up-text">Built for organizations that require certainty, security, and seamless authentication.</p>
+                <button class="cta-btn interactive">Schedule Consultation</button>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- MANDATORY LIBRARIES -->
+    <!-- GSAP Core & ScrollTrigger -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+    <!-- Lenis Smooth Scroll -->
+    <script src="https://unpkg.com/lenis@1.1.13/dist/lenis.min.js"></script>
+    <!-- SplitType -->
+    <script src="https://unpkg.com/split-type"></script>
+    <!-- Three.js -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+
+    <!-- ES Module Application Script -->
+    <script type="module" src="js/app.js"></script>
+</body>
+</html>
